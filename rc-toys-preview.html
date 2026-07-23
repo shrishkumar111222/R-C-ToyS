@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R C TOYS | Toy Store in Vijayawada</title>
+<meta name="description" content="Discover toys, games, educational toys, soft toys and kids' gifts at R C TOYS in Vijayawada. Browse our collection and contact us for availability.">
+<meta property="og:title" content="R C TOYS | Toy Store in Vijayawada">
+<meta property="og:description" content="Toys, games, soft toys and gifts for children of every age — in 1 Town, Tarapet, Vijayawada.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ToyStore","name":"R C TOYS","telephone":"+91 81255 51000","address":{"@type":"PostalAddress","streetAddress":"Rathi Complex, Ramgopal St, 1 Town, Tarapet","addressLocality":"Vijayawada","addressRegion":"Andhra Pradesh","postalCode":"520001","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":16.5144366,"longitude":80.6117575},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.4,"reviewCount":93}}
+</script>
+<style>
+:root{
+  --cream:#FFF8F0; --paper:#FFFDFA; --ink:#1C1B33; --muted:#6A6880;
+  --tomato:#FF4D2E; --sun:#FFC531; --teal:#0FB3A5; --bubble:#FF77A9; --sky:#3D8BFF; --grass:#57C24B;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Outfit',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --wrap:1240px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);background:var(--cream);color:var(--ink);
+  line-height:1.55;overflow-x:hidden;position:relative;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(255,197,49,.16), transparent 42%),
+    radial-gradient(circle at 88% 4%, rgba(255,119,169,.14), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(15,179,165,.10), transparent 45%);
+  background-attachment:fixed;
+}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E")}
+img,svg,iframe{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+::selection{background:var(--sun);color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip:focus{position:fixed;left:16px;top:16px;z-index:200;width:auto;height:auto;clip:auto;background:var(--ink);color:var(--cream);padding:12px 20px;border-radius:999px}
+
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:20px;position:relative;z-index:1}
+@media(min-width:640px){.wrap{padding-inline:24px}}
+@media(min-width:1024px){.wrap{padding-inline:40px}}
+
+.headline{font-family:var(--display);font-weight:600;line-height:.99;letter-spacing:-.02em}
+.eyebrow{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.lede{color:var(--muted);font-size:1.02rem;line-height:1.65}
+
+/* ---- Chunky toy-block button: the signature interaction ---- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid var(--ink);
+  border-radius:999px;padding:12px 24px;font-size:.95rem;font-weight:600;letter-spacing:-.01em;
+  background:var(--paper);cursor:pointer;box-shadow:0 5px 0 0 var(--ink);
+  transition:transform .15s ease,box-shadow .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 0 var(--ink)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 0 var(--ink)}
+.btn--primary{background:var(--tomato);color:#fff}
+.btn--sun{background:var(--sun)}
+.btn--teal{background:var(--teal);color:#fff}
+.btn--sm{padding:8px 16px;font-size:.82rem;box-shadow:0 4px 0 0 var(--ink)}
+.btn--full{width:100%}
+.btn svg{width:17px;height:17px;flex:0 0 auto}
+
+.card{border:2px solid var(--ink);border-radius:28px;background:var(--paper)}
+.shadow-block{box-shadow:0 6px 0 0 var(--ink)}
+.chip{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;
+  background:var(--paper);padding:5px 13px;font-size:.76rem;font-weight:600}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes wobble{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes ping{75%,100%{transform:scale(2);opacity:0}}
+.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+
+/* ---- Header ---- */
+header.site{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.site.scrolled{background:rgba(255,248,240,.93);backdrop-filter:blur(10px);box-shadow:0 2px 0 0 rgba(28,27,51,.12)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:74px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo__mark{position:relative;display:grid;place-items:center;width:40px;height:40px;border:2px solid var(--ink);
+  border-radius:14px;background:var(--tomato);color:#fff;font-family:var(--display);font-weight:700;font-size:1.05rem;
+  box-shadow:0 4px 0 0 var(--ink);flex:0 0 auto}
+.logo__mark::after{content:'';position:absolute;right:-4px;top:-4px;width:12px;height:12px;border:2px solid var(--ink);border-radius:50%;background:var(--sun)}
+.logo__name{font-family:var(--display);font-size:1.32rem;font-weight:700;letter-spacing:-.02em;line-height:1;display:block}
+.logo__sub{font-size:.6rem;font-weight:600;text-transform:uppercase;letter-spacing:.28em;color:var(--muted);display:block;margin-top:3px}
+nav.primary ul{display:flex;align-items:center;gap:2px;list-style:none}
+nav.primary a{padding:8px 12px;border-radius:999px;font-size:.9rem;font-weight:500;color:rgba(28,27,51,.8);transition:background .15s,color .15s}
+nav.primary a:hover{background:rgba(28,27,51,.06);color:var(--ink)}
+.actions{display:flex;align-items:center;gap:8px}
+.icon-btn{display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--ink);border-radius:50%;
+  background:var(--paper);cursor:pointer;transition:transform .15s}
+.icon-btn:hover{transform:translateY(-2px)}
+.icon-btn svg{width:18px;height:18px}
+.icon-btn--sun{background:var(--sun)}
+.icon-btn--tomato{background:var(--tomato);color:#fff}
+@media(max-width:1279px){nav.primary{display:none}}
+@media(min-width:1280px){#menuBtn{display:none}}
+@media(max-width:767px){.wa-nav{display:none}}
+@media(max-width:639px){.call-nav{display:none}}
+
+/* ---- Hero ---- */
+.hero{position:relative;padding:32px 0 24px;overflow:hidden}
+@media(min-width:640px){.hero{padding-top:56px}}
+.hero__floaters{position:absolute;inset:0;pointer-events:none;display:none}
+@media(min-width:1024px){.hero__floaters{display:block}}
+.floater{position:absolute;display:grid;place-items:center;width:80px;height:80px;border-radius:36px;
+  border:2px solid rgba(28,27,51,.15);font-size:2.25rem;animation:floaty 6s ease-in-out infinite}
+.hero__head{max-width:860px;margin-inline:auto;text-align:center}
+.hero h1{font-size:clamp(2.6rem,8.5vw,5.4rem);margin-top:16px}
+.hero h1 .u{position:relative;display:inline-block}
+.hero h1 .u span{position:relative;z-index:1}
+.hero h1 .u svg{position:absolute;left:0;bottom:-4px;width:100%;height:14px;color:var(--sun);z-index:0}
+@media(min-width:640px){.hero h1 .u svg{height:18px}}
+.hero__sub{max-width:600px;margin:24px auto 0;font-size:1.12rem;color:var(--muted);line-height:1.6}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
+.hero__trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:40px;list-style:none}
+
+.hero__visual{position:relative;max-width:980px;margin:48px auto 0}
+.hero__tiles{display:grid;grid-template-columns:repeat(2,1fr);overflow:hidden}
+@media(min-width:640px){.hero__tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{position:relative;aspect-ratio:4/5;display:grid;place-items:center;border-color:rgba(28,27,51,.1)}
+.tile span.g{font-size:clamp(3rem,10vw,5rem);transition:transform .5s}
+.tile:hover span.g{transform:scale(1.1) rotate(-6deg)}
+.tile b{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;
+  border:2px solid var(--ink);border-radius:999px;background:var(--paper);padding:3px 12px;font-size:.7rem;font-weight:700}
+.tile:nth-child(1){background:rgba(255,119,169,.2);border-right:2px solid rgba(28,27,51,.1);border-bottom:2px solid rgba(28,27,51,.1)}
+.tile:nth-child(2){background:rgba(255,77,46,.12);border-bottom:2px solid rgba(28,27,51,.1)}
+.tile:nth-child(3){background:rgba(255,197,49,.25);border-right:2px solid rgba(28,27,51,.1)}
+.tile:nth-child(4){background:rgba(15,179,165,.12)}
+@media(min-width:640px){
+  .tile:nth-child(1),.tile:nth-child(2),.tile:nth-child(3){border-right:2px solid rgba(28,27,51,.1);border-bottom:0}
+}
+.hero__note{border-top:2px solid rgba(28,27,51,.1);background:var(--paper);text-align:center;padding:10px;
+  font-size:.68rem;font-weight:500;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.sticker{position:absolute;right:-8px;top:-24px;z-index:5;display:grid;place-items:center;width:96px;height:96px;
+  border:2px solid var(--ink);border-radius:50%;background:var(--sun);text-align:center;
+  box-shadow:0 4px 0 0 var(--ink);animation:wobble 3.5s ease-in-out infinite}
+@media(min-width:640px){.sticker{width:112px;height:112px;right:-20px}}
+.sticker b{display:block;font-family:var(--display);font-size:1.75rem;line-height:1}
+.sticker small{display:block;font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+
+/* ---- Marquee ---- */
+.marquee{position:relative;margin:16px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);
+  background:var(--tomato);color:var(--paper);padding:12px 0;overflow:hidden}
+@media(min-width:640px){.marquee{margin:32px 0}}
+.marquee__track{display:flex;width:max-content;animation:marquee 28s linear infinite}
+.marquee ul{display:flex;flex:0 0 auto;list-style:none}
+.marquee li{display:flex;align-items:center;gap:24px;white-space:nowrap;padding:0 24px;
+  font-family:var(--display);font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
+.marquee li i{color:var(--sun);font-style:normal}
+
+/* ---- Sections ---- */
+section.pad{padding:56px 0}
+@media(min-width:640px){section.pad{padding:80px 0}}
+.sec-head{display:flex;flex-direction:column;gap:16px;margin-bottom:32px}
+@media(min-width:640px){.sec-head{flex-direction:row;align-items:flex-end;justify-content:space-between;margin-bottom:44px}}
+.sec-head--c{align-items:center;text-align:center;flex-direction:column}
+.sec-head h2{font-size:clamp(1.9rem,5vw,3.1rem);margin-top:10px}
+.sec-head .lede{margin-top:12px;max-width:620px}
+.sec-head--c .lede{margin-inline:auto}
+
+/* ---- Category rail / grid ---- */
+.cat-rail{display:flex;gap:14px;overflow-x:auto;padding:0 20px 8px;margin:0 -20px;scrollbar-width:none}
+.cat-rail::-webkit-scrollbar{display:none}
+.cat-grid{display:none;gap:16px}
+@media(min-width:640px){
+  .cat-rail{display:none}
+  .cat-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:1024px){.cat-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1280px){.cat-grid{grid-template-columns:repeat(5,1fr)}}
+.cat{position:relative;display:flex;flex-direction:column;overflow:hidden;flex:0 0 168px;
+  transition:transform .2s,box-shadow .2s,opacity .65s,translate .65s}
+.cat-grid .cat{flex:1 1 auto}
+.cat:hover{transform:translateY(-6px);box-shadow:0 6px 0 0 var(--ink)}
+.cat.reveal:hover{transform:translateY(-6px)}
+.cat__img{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.cat__img span{font-size:clamp(2.4rem,7vw,3.4rem);transition:transform .5s}
+.cat:hover .cat__img span{transform:scale(1.1) rotate(-12deg)}
+.cat__body{border-top:2px solid rgba(28,27,51,.1);padding:12px 14px}
+.cat__body h3{font-size:.92rem;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.cat__body p{font-size:.75rem;color:var(--muted);margin-top:2px}
+.cat__go{position:absolute;right:12px;top:12px;display:grid;place-items:center;width:28px;height:28px;
+  border:2px solid var(--ink);border-radius:50%;background:var(--paper);font-size:.75rem;opacity:0;transform:translateY(4px);transition:.2s}
+.cat:hover .cat__go{opacity:1;transform:none}
+
+/* ---- Ages ---- */
+.age-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:640px){.age-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.age-grid{grid-template-columns:repeat(5,1fr)}}
+.age{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px 16px;text-align:center;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,opacity .65s}
+.age:hover{transform:translateY(-6px);box-shadow:0 6px 0 0 var(--ink)}
+.age em{font-size:2.25rem;font-style:normal;transition:transform .5s}
+.age:hover em{transform:scale(1.1) rotate(-12deg)}
+.age b{font-family:var(--display);font-size:1.25rem;letter-spacing:-.02em}
+.age small{font-size:.78rem;color:var(--muted);line-height:1.35}
+
+/* ---- Products ---- */
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:0 -20px 28px;padding:0 20px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+@media(min-width:640px){.tabs{margin-inline:0;padding-inline:0}}
+.tab{flex:0 0 auto;border:2px solid var(--ink);border-radius:999px;background:var(--paper);
+  padding:10px 20px;font-size:.88rem;font-weight:600;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.tab:hover{transform:translateY(-2px)}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--cream);box-shadow:0 4px 0 0 var(--ink)}
+.prod-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(min-width:640px){.prod-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1280px){.prod-grid{grid-template-columns:repeat(4,1fr)}}
+.prod{display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,box-shadow .2s,opacity .6s}
+.prod:hover{transform:translateY(-6px);box-shadow:0 6px 0 0 var(--ink)}
+.prod__media{position:relative;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+.prod__media .dots{position:absolute;inset:0;opacity:.16;
+  background-image:radial-gradient(circle,var(--ink) 1.6px,transparent 1.6px);background-size:14px 14px}
+.prod__media .g{position:relative;font-size:clamp(2.5rem,9vw,4.25rem);transition:transform .5s}
+.prod:hover .prod__media .g{transform:scale(1.1) rotate(-6deg)}
+.prod__pending{position:absolute;left:8px;bottom:8px;background:rgba(28,27,51,.75);color:var(--cream);
+  border-radius:999px;padding:2px 8px;font-size:.56rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.badge{position:absolute;left:12px;top:12px;border:2px solid var(--ink);border-radius:999px;padding:3px 10px;
+  font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.badge--best{background:var(--tomato);color:#fff}
+.badge--new{background:var(--teal);color:#fff}
+.badge--trending{background:var(--sun)}
+.badge--favourite{background:var(--bubble);color:#fff}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;border:2px solid var(--ink);border-radius:999px;
+  background:var(--paper);padding:8px;font-size:.78rem;font-weight:700;cursor:pointer;
+  opacity:0;transform:translateY(10px);transition:.2s}
+.prod:hover .quick,.quick:focus-visible{opacity:1;transform:none}
+.prod__body{display:flex;flex-direction:column;flex:1;padding:16px}
+.prod__cat{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.prod__body h3{margin-top:6px;font-size:.97rem;font-weight:600;letter-spacing:-.01em;line-height:1.35}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pill{background:rgba(28,27,51,.06);border-radius:999px;padding:2px 9px;font-size:.68rem;font-weight:600;color:var(--muted)}
+.prod__foot{margin-top:auto;padding-top:16px}
+.price{font-family:var(--display);font-size:1.08rem;font-weight:700;letter-spacing:-.02em}
+.avail{font-size:.72rem;color:var(--muted);margin-top:2px}
+.prod__btns{display:flex;gap:8px;margin-top:12px}
+.prod__btns .btn{flex:1}
+.prod__btns .btn.ico{flex:0 0 auto;padding-inline:12px}
+
+/* toned backgrounds */
+.t-tomato{background:rgba(255,77,46,.10)} .t-sun{background:rgba(255,197,49,.20)}
+.t-teal{background:rgba(15,179,165,.10)} .t-bubble{background:rgba(255,119,169,.15)}
+.t-sky{background:rgba(61,139,255,.10)} .t-grass{background:rgba(87,194,75,.15)}
+
+/* ---- Filters bar ---- */
+.filterbar{padding:14px;margin-bottom:24px}
+.filterbar__row{display:flex;flex-direction:column;gap:12px}
+@media(min-width:640px){.filterbar__row{flex-direction:row;align-items:center}}
+.searchbox{display:flex;align-items:center;gap:8px;flex:1;border:2px solid rgba(28,27,51,.12);
+  border-radius:999px;background:var(--cream);padding:0 14px}
+.searchbox input{flex:1;min-width:0;background:none;border:0;outline:none;padding:10px 0;font-size:.95rem}
+.searchbox svg{width:17px;height:17px;color:var(--muted);flex:0 0 auto}
+.select{border:2px solid var(--ink);border-radius:999px;background:var(--paper);padding:10px 16px;
+  font-size:.88rem;font-weight:600;cursor:pointer}
+.chipsrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.fchip{border:2px solid var(--ink);border-radius:999px;background:var(--paper);padding:6px 14px;
+  font-size:.82rem;font-weight:600;cursor:pointer;transition:.15s}
+.fchip:hover{transform:translateY(-2px)}
+.fchip[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.empty{padding:64px 24px;text-align:center}
+.empty em{font-size:3rem;font-style:normal}
+.empty h3{font-family:var(--display);font-size:1.6rem;margin-top:14px}
+.empty p{color:var(--muted);max-width:420px;margin:8px auto 0}
+
+/* ---- Promo ---- */
+.promo{position:relative;overflow:hidden;background:var(--ink);color:var(--cream)}
+.promo::before{content:'';position:absolute;inset:0;opacity:.25;
+  background-image:radial-gradient(circle at 15% 20%,rgba(255,197,49,.55),transparent 40%),radial-gradient(circle at 85% 80%,rgba(255,119,169,.5),transparent 42%)}
+.promo__in{position:relative;display:grid;gap:32px;align-items:center;padding:48px 24px}
+@media(min-width:640px){.promo__in{padding:64px 48px}}
+@media(min-width:1024px){.promo__in{grid-template-columns:1.35fr 1fr}}
+.promo h2{font-size:clamp(2rem,5.5vw,3.4rem);margin-top:12px}
+.promo p{margin-top:16px;max-width:540px;color:rgba(255,248,240,.75);line-height:1.65}
+.promo .eyebrow{color:var(--sun)}
+.promo__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.promo__toys{display:none;justify-content:center;gap:12px}
+@media(min-width:1024px){.promo__toys{display:flex}}
+.promo__toys span{display:grid;place-items:center;width:96px;height:96px;border:2px solid rgba(255,248,240,.25);
+  border-radius:36px;font-size:2.75rem;animation:floaty 6s ease-in-out infinite}
+
+/* ---- Benefits ---- */
+.ben-grid{display:grid;gap:16px}
+@media(min-width:640px){.ben-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.ben-grid{grid-template-columns:repeat(3,1fr)}}
+.ben{padding:24px;transition:transform .2s,box-shadow .2s,opacity .65s}
+.ben:hover{transform:translateY(-4px);box-shadow:0 4px 0 0 var(--ink)}
+.ben em{display:grid;place-items:center;width:56px;height:56px;border:2px solid var(--ink);border-radius:18px;font-size:1.5rem;font-style:normal}
+.ben h3{font-family:var(--display);font-size:1.25rem;font-weight:700;letter-spacing:-.02em;margin-top:16px}
+.ben p{font-size:.94rem;color:var(--muted);margin-top:8px;line-height:1.6}
+
+/* ---- Split card (about / store) ---- */
+.split{display:grid;overflow:hidden}
+@media(min-width:1024px){.split{grid-template-columns:1fr 1.15fr}}
+.split__media{position:relative;min-height:260px;display:grid;place-items:center;font-size:4.5rem}
+.split__body{padding:28px;border-top:2px solid rgba(28,27,51,.1)}
+@media(min-width:640px){.split__body{padding:40px}}
+@media(min-width:1024px){.split__body{border-top:0;border-left:2px solid rgba(28,27,51,.1)}}
+.split__body h2{font-size:clamp(1.8rem,4.4vw,2.7rem);margin-top:10px}
+.pending{position:absolute;left:12px;bottom:12px;background:rgba(28,27,51,.75);color:var(--cream);
+  border-radius:999px;padding:3px 10px;font-size:.58rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+
+/* ---- Reviews ---- */
+.rating{max-width:420px;margin:0 auto 32px;padding:28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.rating .stars{display:flex;gap:2px;color:var(--sun)}
+.rating .stars svg{width:20px;height:20px}
+.rating .stars svg:last-child{opacity:.45}
+.rating b{font-family:var(--display);font-size:3rem;line-height:1;font-weight:700}
+.rating small{font-size:.88rem;color:var(--muted)}
+.rev-grid{display:grid;gap:16px}
+@media(min-width:640px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.rev{padding:24px}
+.rev em{font-size:1.9rem;font-style:normal}
+.rev h3{font-family:var(--display);font-size:1.12rem;font-weight:700;letter-spacing:-.02em;margin-top:12px}
+.rev p{font-size:.92rem;color:var(--muted);margin-top:6px;line-height:1.6}
+.rev small{display:block;margin-top:16px;font-size:.66rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:rgba(106,104,128,.7)}
+
+/* ---- Store ---- */
+.store{display:grid;overflow:hidden}
+@media(min-width:1024px){.store{grid-template-columns:1fr 1fr}}
+.store__body{padding:28px}
+@media(min-width:640px){.store__body{padding:40px}}
+.store__body h2{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-top:10px}
+address{font-style:normal;margin-top:24px}
+.addr-row{display:flex;gap:12px;line-height:1.6}
+.addr-row svg{width:18px;height:18px;color:var(--tomato);flex:0 0 auto;margin-top:5px}
+.phone-link{font-weight:600;font-size:1.02rem;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:4px;text-underline-offset:4px}
+.hours{margin-top:24px;border:2px solid rgba(28,27,51,.1);border-radius:18px;background:var(--cream);padding:16px}
+.hours h3{display:flex;align-items:center;gap:8px;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);margin-bottom:10px}
+.hours h3 svg{width:15px;height:15px}
+.hours ul{list-style:none;display:grid;gap:4px;font-size:.88rem}
+.hours li{display:flex;justify-content:space-between;gap:16px}
+.hours li span{color:var(--muted)}
+.hours li b{font-weight:600}
+.hours>p{font-size:.72rem;color:var(--muted);margin-top:12px}
+.store__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.store__map{position:relative;min-height:320px;border-top:2px solid rgba(28,27,51,.1)}
+@media(min-width:1024px){.store__map{border-top:0;border-left:2px solid rgba(28,27,51,.1)}}
+.store__map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ---- Form ---- */
+.form{padding:24px}
+@media(min-width:640px){.form{padding:32px}}
+.form h2{font-family:var(--display);font-size:1.6rem;font-weight:700;letter-spacing:-.02em}
+.form>p{font-size:.92rem;color:var(--muted);margin-top:8px;line-height:1.6}
+.fields{display:grid;gap:16px;margin-top:24px}
+@media(min-width:640px){.fields{grid-template-columns:repeat(2,1fr)}.span2{grid-column:1/-1}}
+.field label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px}
+.field .req{color:var(--tomato)}
+.field .opt{font-weight:400;color:var(--muted)}
+.input{width:100%;border:2px solid rgba(28,27,51,.15);border-radius:16px;background:var(--cream);
+  padding:12px 16px;outline:none;transition:border-color .15s;font-size:.95rem}
+.input:focus{border-color:var(--ink)}
+textarea.input{resize:vertical;min-height:110px}
+.err{color:var(--tomato);font-size:.84rem;margin-top:4px;display:none}
+.field.invalid .err{display:block}
+.field.invalid .input{border-color:var(--tomato)}
+.formnote{margin-top:16px;border-radius:16px;padding:12px 16px;font-size:.88rem;font-weight:600;display:none}
+.formnote.ok{display:block;border:2px solid var(--teal);background:rgba(15,179,165,.1);color:var(--teal)}
+
+/* ---- Footer ---- */
+footer.site{position:relative;z-index:1;margin-top:32px;border-top:2px solid var(--ink);background:var(--ink);
+  color:var(--cream);padding:56px 0 96px}
+@media(min-width:768px){footer.site{padding-bottom:56px}}
+.foot-grid{display:grid;gap:40px}
+@media(min-width:1024px){.foot-grid{grid-template-columns:1.5fr 1fr 1fr 1.3fr}}
+footer.site .logo__sub{color:rgba(255,248,240,.6)}
+footer.site p.about{max-width:320px;font-size:.94rem;color:rgba(255,248,240,.65);margin-top:16px;line-height:1.65}
+.foot-note{margin-top:20px;font-size:.78rem;color:rgba(255,248,240,.45)}
+footer.site h2{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--sun)}
+footer.site ul{list-style:none;margin-top:16px;display:grid;gap:10px}
+footer.site a{color:rgba(255,248,240,.7);font-size:.94rem;transition:color .15s}
+footer.site a:hover{color:var(--cream)}
+.foot-contact li{display:flex;gap:10px;align-items:flex-start;color:rgba(255,248,240,.7);font-size:.94rem;line-height:1.5}
+.foot-contact svg{width:17px;height:17px;flex:0 0 auto;margin-top:3px}
+.foot-bottom{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,248,240,.15);
+  display:flex;flex-direction:column;gap:12px;font-size:.84rem;color:rgba(255,248,240,.55)}
+@media(min-width:640px){.foot-bottom{flex-direction:row;align-items:center;justify-content:space-between}}
+.foot-bottom div{display:flex;gap:20px}
+
+/* ---- Floating actions ---- */
+.fab-wa{position:fixed;right:16px;bottom:86px;z-index:40;display:flex;align-items:center;gap:8px;
+  border:2px solid var(--ink);border-radius:999px;background:#25D366;color:#fff;padding:13px 16px;
+  box-shadow:0 6px 0 0 var(--ink);transition:transform .2s}
+.fab-wa:hover{transform:translateY(-4px)}
+.fab-wa svg{width:24px;height:24px}
+.fab-wa b{display:none;font-size:.88rem}
+@media(min-width:768px){.fab-wa{right:24px;bottom:24px}.fab-wa b{display:block}}
+.fab-wa i{position:absolute;right:-2px;top:-2px;width:14px;height:14px;border:2px solid var(--ink);
+  border-radius:50%;background:var(--sun)}
+.fab-wa i::before{content:'';position:absolute;inset:-2px;border-radius:50%;background:var(--sun);animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
+.fab-top{position:fixed;left:16px;bottom:86px;z-index:40;display:grid;place-items:center;width:48px;height:48px;
+  border:2px solid var(--ink);border-radius:50%;background:var(--paper);box-shadow:0 4px 0 0 var(--ink);
+  cursor:pointer;opacity:0;transform:translateY(16px);pointer-events:none;transition:.3s}
+.fab-top.show{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:768px){.fab-top{left:24px;bottom:24px}}
+
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:2px solid var(--ink);
+  background:rgba(255,248,240,.96);backdrop-filter:blur(8px);padding-bottom:env(safe-area-inset-bottom)}
+@media(min-width:768px){.tabbar{display:none}}
+.tabbar ul{display:grid;grid-template-columns:repeat(5,1fr);list-style:none}
+.tabbar a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 2px;
+  font-size:.64rem;font-weight:600;color:rgba(28,27,51,.7)}
+.tabbar svg{width:20px;height:20px}
+.tabbar a.wa{color:#128C4A}
+
+/* ---- Overlays ---- */
+.overlay{position:fixed;inset:0;z-index:70;opacity:0;pointer-events:none;transition:opacity .25s}
+.overlay.open{opacity:1;pointer-events:auto}
+.overlay__bg{position:absolute;inset:0;background:rgba(28,27,51,.55);backdrop-filter:blur(4px)}
+.drawer{position:fixed;inset:0;z-index:60;pointer-events:none}
+.drawer.open{pointer-events:auto}
+.drawer__bg{position:absolute;inset:0;background:rgba(28,27,51,.45);opacity:0;transition:opacity .3s}
+.drawer.open .drawer__bg{opacity:1}
+.drawer__panel{position:absolute;right:0;top:0;height:100%;width:86%;max-width:380px;display:flex;flex-direction:column;
+  border-left:2px solid var(--ink);background:var(--cream);transform:translateX(100%);transition:transform .3s}
+.drawer.open .drawer__panel{transform:none}
+.drawer__head{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:2px solid rgba(28,27,51,.1)}
+.drawer__nav{flex:1;overflow-y:auto;padding:16px 20px}
+.drawer__nav ul{list-style:none;display:grid;gap:4px}
+.drawer__nav a{display:block;padding:14px 16px;border-radius:16px;font-family:var(--display);font-size:1.4rem;font-weight:600;letter-spacing:-.02em}
+.drawer__nav a:hover{background:rgba(28,27,51,.05)}
+.drawer__foot{display:grid;gap:12px;padding:20px;border-top:2px solid rgba(28,27,51,.1)}
+
+.searchpanel{position:relative;max-width:672px;margin:96px auto 0;padding:8px}
+.searchpanel form{display:flex;align-items:center;gap:8px}
+.searchpanel input{flex:1;min-width:0;background:none;border:0;outline:none;padding:12px 8px;font-size:1.05rem}
+.searchpanel svg{width:18px;height:18px;color:var(--muted);margin-left:12px;flex:0 0 auto}
+.overlay p.hint{text-align:center;color:rgba(255,253,250,.8);font-size:.86rem;margin-top:16px}
+
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}
+@media(min-width:640px){.modal.open{align-items:center}}
+.modal__panel{position:relative;width:100%;max-width:768px;max-height:92vh;overflow-y:auto;
+  border:2px solid var(--ink);border-top-left-radius:36px;border-top-right-radius:36px;background:var(--paper);
+  box-shadow:0 6px 0 0 var(--ink);animation:rise .35s cubic-bezier(.22,1,.36,1) both}
+@media(min-width:640px){.modal__panel{border-radius:36px}}
+.modal__close{position:absolute;right:16px;top:16px;z-index:5}
+.modal__grid{display:grid}
+@media(min-width:640px){.modal__grid{grid-template-columns:1fr 1fr}}
+.modal__media{position:relative;aspect-ratio:5/4;display:grid;place-items:center;font-size:4.5rem;
+  border-bottom:2px solid rgba(28,27,51,.1)}
+@media(min-width:640px){.modal__media{aspect-ratio:auto;min-height:380px;border-bottom:0;border-right:2px solid rgba(28,27,51,.1)}}
+.modal__body{padding:24px}
+@media(min-width:640px){.modal__body{padding:32px}}
+.modal__body h2{font-family:var(--display);font-size:1.75rem;font-weight:700;letter-spacing:-.02em;margin-top:8px}
+.modal__body>p{color:var(--muted);font-size:.95rem;margin-top:12px;line-height:1.6}
+.modal dl{margin-top:20px;display:grid;gap:8px;font-size:.9rem}
+.modal dl>div{display:flex;gap:8px}
+.modal dt{width:112px;flex:0 0 auto;font-weight:600}
+.modal dd{color:var(--muted)}
+.modal__price{margin-top:24px;border:2px solid rgba(28,27,51,.1);border-radius:18px;background:var(--cream);padding:16px}
+.modal__price small{display:block;font-size:.75rem;color:var(--muted);margin-top:4px}
+.modal__cta{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+@media(min-width:640px){.modal__cta{flex-direction:row}.modal__cta .btn{flex:1}}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="sr skip" href="#main">Skip to content</a>
+
+<header class="site" id="header">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="R C TOYS home">
+      <span class="logo__mark" aria-hidden="true">RC</span>
+      <span><span class="logo__name">R C TOYS</span><span class="logo__sub">Vijayawada</span></span>
+    </a>
+
+    <nav class="primary" aria-label="Primary">
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#ages">Age Groups</a></li>
+        <li><a href="#shop" data-tag="new">New Arrivals</a></li>
+        <li><a href="#shop" data-tag="best-seller">Best Sellers</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search toys">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      </button>
+      <a class="icon-btn icon-btn--sun call-nav" href="tel:+918125551000" aria-label="Call R C TOYS on +91 81255 51000">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2z"/></svg>
+      </a>
+      <a class="btn btn--teal btn--sm wa-nav" data-wa="general" href="#" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.03-5.1-2.9-6.96A9.77 9.77 0 0 0 12.04 2Zm0 17.94h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.14 8.14 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19 2.19 0 4.25.86 5.8 2.4a8.14 8.14 0 0 1 2.4 5.8c0 4.52-3.68 8.19-8.2 8.19Zm4.5-6.13c-.25-.13-1.46-.72-1.69-.8-.22-.08-.39-.13-.55.12-.16.25-.63.8-.77.96-.14.16-.28.19-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67 1.55.67 2.15.73 2.92.61.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.47-.3Z"/></svg>
+        WhatsApp
+      </a>
+      <button class="icon-btn icon-btn--tomato" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main"><span id="top"></span>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero__floaters" aria-hidden="true">
+    <span class="floater" style="left:4%;top:14%;background:rgba(255,119,169,.25);animation-delay:0s">🧸</span>
+    <span class="floater" style="right:6%;top:8%;background:rgba(255,77,46,.2);animation-delay:1.1s">🏎️</span>
+    <span class="floater" style="left:10%;bottom:12%;background:rgba(15,179,165,.2);animation-delay:2.2s">🧩</span>
+    <span class="floater" style="right:4%;bottom:18%;background:rgba(255,197,49,.35);animation-delay:.6s">🎁</span>
+  </div>
+
+  <div class="wrap">
+    <div class="hero__head">
+      <p class="eyebrow rise">Toy Store · 1 Town, Tarapet · Vijayawada</p>
+      <h1 class="headline rise" style="animation-delay:.09s">
+        Big Smiles Start with the
+        <span class="u"><span>Right Toy.</span>
+          <svg viewBox="0 0 300 22" preserveAspectRatio="none" aria-hidden="true"><path d="M2 15C60 4 120 4 180 10s90 8 118 2" stroke="currentColor" stroke-width="11" stroke-linecap="round" fill="none"/></svg>
+        </span>
+      </h1>
+      <p class="hero__sub rise" style="animation-delay:.18s">Discover toys, games, learning products and exciting gifts for kids of every age at R C TOYS, Vijayawada.</p>
+
+      <div class="hero__cta rise" style="animation-delay:.26s">
+        <a class="btn btn--primary" href="#shop">Shop Toys</a>
+        <a class="btn btn--teal" data-wa="general" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2c5.43 0 9.84-4.4 9.84-9.84a9.77 9.77 0 0 0-9.84-9.84Zm0 17.94a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.14 8.14 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19a8.14 8.14 0 0 1 8.2 8.19c0 4.52-3.68 8.19-8.2 8.19Zm4.5-6.13c-.25-.13-1.46-.72-1.69-.8-.22-.08-.39-.13-.55.12-.16.25-.63.8-.77.96-.14.16-.28.19-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67 1.55.67 2.15.73 2.92.61.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.47-.3Z"/></svg>
+          WhatsApp Us
+        </a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=R+C+TOYS+Rathi+Complex+Ramgopal+St+Tarapet+Vijayawada" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get Directions
+        </a>
+      </div>
+
+      <ul class="hero__trust rise" style="animation-delay:.34s">
+        <li class="chip" style="background:var(--sun)">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.95-4.8 4.65 1.14 6.6L12 17.6l-5.84 3.1L7.3 14.1 2.5 9.45 9.1 8.5 12 2.5Z"/></svg>
+          4.4 Google Rating
+        </li>
+        <li class="chip">93+ Customer Reviews</li>
+        <li class="chip">Wide Toy Collection</li>
+        <li class="chip">Open 7 Days</li>
+      </ul>
+    </div>
+
+    <div class="hero__visual rise" style="animation-delay:.42s">
+      <div class="card shadow-block" style="overflow:hidden">
+        <div class="hero__tiles">
+          <div class="tile"><span class="g" aria-hidden="true">🧸</span><b>Soft Toys</b></div>
+          <div class="tile"><span class="g" aria-hidden="true">🏎️</span><b>RC &amp; Cars</b></div>
+          <div class="tile"><span class="g" aria-hidden="true">🧱</span><b>Blocks</b></div>
+          <div class="tile"><span class="g" aria-hidden="true">🎨</span><b>Craft &amp; Learn</b></div>
+        </div>
+        <p class="hero__note">Placeholder tiles — replace with store photography</p>
+      </div>
+      <div class="sticker" aria-hidden="true"><div><b>4.4★</b><small>on Google</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marqueeTrack"></div>
+</div>
+
+<!-- ===== CATEGORIES ===== -->
+<section class="pad" id="categories">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Shop by category</p>
+        <h2 class="headline">Find it by the kind of fun</h2>
+        <p class="lede">Fourteen shelves worth of toys, sorted the way parents actually look for them.</p>
+      </div>
+      <a class="btn btn--sm" href="#shop">Browse everything →</a>
+    </div>
+    <div class="cat-rail" id="catRail"></div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ===== AGES ===== -->
+<section class="pad" id="ages">
+  <div class="wrap">
+    <div class="sec-head sec-head--c reveal">
+      <div>
+        <p class="eyebrow">Shop by age</p>
+        <h2 class="headline">Find the Perfect Toy for Every Age</h2>
+        <p class="lede">Buying a gift and not sure what suits? Start with the age and narrow from there.</p>
+      </div>
+    </div>
+    <div class="age-grid" id="ageGrid"></div>
+    <p class="lede reveal" style="text-align:center;max-width:560px;margin:32px auto 0">Still stuck? Tell us the age and the budget on WhatsApp and we will suggest a few options before you visit.</p>
+    <div class="reveal" style="display:flex;justify-content:center;margin-top:20px">
+      <a class="btn btn--teal" data-wa="gifting" href="#" target="_blank" rel="noopener noreferrer">Ask for a recommendation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SHOP ===== -->
+<section class="pad" id="shop">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">From our shelves</p>
+        <h2 class="headline">A sample of what we stock</h2>
+        <p class="lede">Placeholder listings that show how browsing works. Real products, photos and prices go in before launch.</p>
+      </div>
+    </div>
+
+    <div class="card filterbar reveal">
+      <div class="filterbar__row">
+        <div class="searchbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <label class="sr" for="q">Search products</label>
+          <input id="q" type="search" placeholder="Search teddy bears, RC cars, puzzles…">
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <label class="sr" for="sort">Sort products</label>
+          <select class="select" id="sort">
+            <option value="popular">Popular</option>
+            <option value="newest">Newest</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Product collections" id="tabs">
+      <button class="tab" role="tab" aria-selected="true" data-tag="">All</button>
+      <button class="tab" role="tab" aria-selected="false" data-tag="best-seller">Best Sellers</button>
+      <button class="tab" role="tab" aria-selected="false" data-tag="new">New Arrivals</button>
+      <button class="tab" role="tab" aria-selected="false" data-tag="trending">Trending Toys</button>
+      <button class="tab" role="tab" aria-selected="false" data-tag="favourite">Customer Favourites</button>
+    </div>
+
+    <div class="chipsrow" id="activeChips"></div>
+    <p class="lede" id="count" aria-live="polite" style="margin-bottom:16px;font-size:.9rem"></p>
+    <div class="prod-grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ===== PROMO ===== -->
+<section class="pad">
+  <div class="wrap">
+    <div class="card promo reveal shadow-block" style="overflow:hidden">
+      <div class="promo__in">
+        <div>
+          <p class="eyebrow">Gifting made easy</p>
+          <h2 class="headline">Make Every Occasion More Fun 🎁</h2>
+          <p>Birthdays, celebrations and everyday surprises — tell us the age and the budget, and we will pull together options before you arrive.</p>
+          <div class="promo__cta">
+            <a class="btn btn--sun" href="#shop">Explore Collection</a>
+            <a class="btn btn--teal" data-wa="gifting" href="#" target="_blank" rel="noopener noreferrer">WhatsApp for Recommendations</a>
+          </div>
+        </div>
+        <div class="promo__toys" aria-hidden="true">
+          <span style="animation-delay:0s">🎈</span>
+          <span style="animation-delay:.8s">🎁</span>
+          <span style="animation-delay:1.6s">🎂</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY ===== -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head sec-head--c reveal">
+      <div>
+        <p class="eyebrow">Why families choose us</p>
+        <h2 class="headline">A toy shop that helps you pick</h2>
+        <p class="lede">What you can expect when you walk in — or message us before you do.</p>
+      </div>
+    </div>
+    <div class="ben-grid" id="benGrid"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="pad" id="about">
+  <div class="wrap">
+    <div class="card split reveal shadow-block">
+      <div class="split__media t-sun">
+        <span aria-hidden="true">🏬</span>
+        <span class="pending">Storefront photo pending</span>
+      </div>
+      <div class="split__body">
+        <p class="eyebrow">About us</p>
+        <h2 class="headline">About R C TOYS</h2>
+        <p class="lede" style="margin-top:16px">R C TOYS is a toy shopping destination in 1 Town, Tarapet — central Vijayawada. The store carries toys, games and gift options for children across age groups, from soft toys and baby rattles through to remote control cars, board games and hobby kits for older children.</p>
+        <p class="lede" style="margin-top:12px">Most people arrive looking for a gift and leave with something chosen with help. That is the part we care about most.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&destination=R+C+TOYS+Rathi+Complex+Ramgopal+St+Tarapet+Vijayawada" target="_blank" rel="noopener noreferrer">Visit the store</a>
+          <a class="btn" href="#contact">Contact us</a>
+        </div>
+        <p style="margin-top:28px;border:2px solid rgba(28,27,51,.1);border-radius:18px;background:var(--cream);padding:16px;font-size:.85rem;line-height:1.6;color:var(--muted)">
+          <strong style="color:var(--ink)">Note for the store owner:</strong> founding year, brand partnerships, product counts and delivery claims have deliberately been left out until you confirm them.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head sec-head--c reveal">
+      <div>
+        <p class="eyebrow">Reviews</p>
+        <h2 class="headline">Loved by Families in Vijayawada</h2>
+        <p class="lede">Our Google rating, and the things customers bring up most.</p>
+      </div>
+    </div>
+
+    <div class="card rating reveal shadow-block">
+      <div class="stars" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.95-4.8 4.65 1.14 6.6L12 17.6l-5.84 3.1L7.3 14.1 2.5 9.45 9.1 8.5 12 2.5Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.95-4.8 4.65 1.14 6.6L12 17.6l-5.84 3.1L7.3 14.1 2.5 9.45 9.1 8.5 12 2.5Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.95-4.8 4.65 1.14 6.6L12 17.6l-5.84 3.1L7.3 14.1 2.5 9.45 9.1 8.5 12 2.5Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.95-4.8 4.65 1.14 6.6L12 17.6l-5.84 3.1L7.3 14.1 2.5 9.45 9.1 8.5 12 2.5Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.95-4.8 4.65 1.14 6.6L12 17.6l-5.84 3.1L7.3 14.1 2.5 9.45 9.1 8.5 12 2.5Z"/></svg>
+      </div>
+      <b>4.4</b>
+      <small>out of 5 · based on 93+ Google reviews</small>
+      <a class="btn btn--sun btn--sm" style="margin-top:16px" href="https://www.google.com/maps/search/R+C+Toys+Vijayawada" target="_blank" rel="noopener noreferrer">Read Google Reviews</a>
+    </div>
+
+    <div class="rev-grid" id="revGrid"></div>
+  </div>
+</section>
+
+<!-- ===== STORE ===== -->
+<section class="pad" id="visit">
+  <div class="wrap">
+    <div class="card store reveal shadow-block">
+      <div class="store__body">
+        <p class="eyebrow">Come say hello</p>
+        <h2 class="headline">Visit R C TOYS in Vijayawada</h2>
+        <address>
+          <div class="addr-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><strong style="display:block">R C TOYS</strong>Rathi Complex, Ramgopal St<br>1 Town, Tarapet<br>Vijayawada, Andhra Pradesh – 520001</span>
+          </div>
+          <div class="addr-row" style="margin-top:16px;align-items:center">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-top:0"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2z"/></svg>
+            <a class="phone-link" href="tel:+918125551000">+91 81255 51000</a>
+          </div>
+        </address>
+
+        <div class="hours">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Store hours</h3>
+          <ul id="hoursList"></ul>
+          <p>Hours as listed on Google. Please call ahead on public holidays.</p>
+        </div>
+
+        <div class="store__cta">
+          <a class="btn btn--sun" href="tel:+918125551000">Call Now</a>
+          <a class="btn btn--teal" data-wa="general" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=R+C+TOYS+Rathi+Complex+Ramgopal+St+Tarapet+Vijayawada" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </div>
+      <div class="store__map">
+        <iframe title="Map showing R C TOYS in Vijayawada" src="https://www.google.com/maps?q=16.5144366,80.6117575&hl=en&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="pad" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2 class="headline">Send an enquiry</h2>
+      </div>
+    </div>
+    <form class="card form reveal" id="enquiry" novalidate>
+      <h2>Tell us what you are looking for</h2>
+      <p>This form opens WhatsApp with your details filled in — that is how the store receives enquiries today. No email backend is connected yet.</p>
+      <div class="fields">
+        <div class="field" id="f-name">
+          <label for="i-name">Name <span class="req">*</span></label>
+          <input class="input" id="i-name" autocomplete="name">
+          <p class="err">Please enter your name.</p>
+        </div>
+        <div class="field" id="f-phone">
+          <label for="i-phone">Phone Number <span class="req">*</span></label>
+          <input class="input" id="i-phone" type="tel" inputmode="tel" autocomplete="tel">
+          <p class="err">Please enter a valid phone number.</p>
+        </div>
+        <div class="field" id="f-email">
+          <label for="i-email">Email <span class="opt">(optional)</span></label>
+          <input class="input" id="i-email" type="email" autocomplete="email">
+          <p class="err">That email address does not look right.</p>
+        </div>
+        <div class="field" id="f-interest">
+          <label for="i-interest">Interested product / category</label>
+          <select class="input" id="i-interest"><option value="">Select one…</option></select>
+        </div>
+        <div class="field span2" id="f-message">
+          <label for="i-message">Message <span class="req">*</span></label>
+          <textarea class="input" id="i-message" rows="4" placeholder="e.g. Looking for a birthday gift for a 6 year old, budget around ₹1,000."></textarea>
+          <p class="err">Tell us a little about what you need.</p>
+        </div>
+      </div>
+      <button class="btn btn--primary" type="submit" style="margin-top:24px">Send Enquiry</button>
+      <p class="formnote" id="formNote" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo">
+          <span class="logo__mark" aria-hidden="true">RC</span>
+          <span><span class="logo__name">R C TOYS</span><span class="logo__sub">Vijayawada</span></span>
+        </div>
+        <p class="about">A toy shopping destination in central Vijayawada — toys, games and gifts for children across age groups.</p>
+        <p class="foot-note">Social links appear here once profile URLs are added to the business config.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Shop links">
+        <h2>For Customers</h2>
+        <ul>
+          <li><a href="#shop" data-tag="new">New Arrivals</a></li>
+          <li><a href="#shop" data-tag="best-seller">Best Sellers</a></li>
+          <li><a href="#ages">Age Groups</a></li>
+          <li><a href="#shop" data-cat="gifting">Gift Hampers</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul class="foot-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+918125551000">+91 81255 51000</a></li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2c5.43 0 9.84-4.4 9.84-9.84A9.77 9.77 0 0 0 12.04 2Zm0 17.94a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.14 8.14 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19a8.14 8.14 0 0 1 8.2 8.19c0 4.52-3.68 8.19-8.2 8.19Z"/></svg><a data-wa="general" href="#" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rathi Complex, Ramgopal St, 1 Town, Tarapet,<br>Vijayawada – 520001</span></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&destination=R+C+TOYS+Rathi+Complex+Ramgopal+St+Tarapet+Vijayawada" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:2px;text-underline-offset:4px">Get directions on Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© <span id="yr"></span> R C TOYS. All Rights Reserved.</p>
+      <div><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Floating actions ===== -->
+<a class="fab-wa" data-wa="general" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat with R C TOYS on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2c5.43 0 9.84-4.4 9.84-9.84A9.77 9.77 0 0 0 12.04 2Zm0 17.94a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.14 8.14 0 0 1-1.25-4.36c0-4.52 3.68-8.19 8.2-8.19a8.14 8.14 0 0 1 8.2 8.19c0 4.52-3.68 8.19-8.2 8.19Zm4.5-6.13c-.25-.13-1.46-.72-1.69-.8-.22-.08-.39-.13-.55.12-.16.25-.63.8-.77.96-.14.16-.28.19-.53.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.62 4.15 3.67 1.55.67 2.15.73 2.92.61.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.47-.3Z"/></svg>
+  <b>Chat with us</b><i aria-hidden="true"></i>
+</a>
+
+<button class="fab-top" id="topBtn" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<nav class="tabbar" aria-label="Quick actions">
+  <ul>
+    <li><a href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.8V20h14V9.8"/></svg>Home</a></li>
+    <li><a href="#categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>Categories</a></li>
+    <li><a href="#shop" id="tabSearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>Search</a></li>
+    <li><a class="wa" data-wa="general" href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2c5.43 0 9.84-4.4 9.84-9.84A9.77 9.77 0 0 0 12.04 2Z"/></svg>WhatsApp</a></li>
+    <li><a href="tel:+918125551000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2z"/></svg>Call</a></li>
+  </ul>
+</nav>
+
+<!-- ===== Mobile drawer ===== -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__bg" data-close></div>
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <div class="logo"><span class="logo__mark" aria-hidden="true">RC</span><span class="logo__name">R C TOYS</span></div>
+      <button class="icon-btn" data-close aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="drawer__nav" aria-label="Mobile">
+      <ul>
+        <li><a href="#top" data-close>Home</a></li>
+        <li><a href="#shop" data-close>Shop</a></li>
+        <li><a href="#categories" data-close>Categories</a></li>
+        <li><a href="#ages" data-close>Age Groups</a></li>
+        <li><a href="#shop" data-tag="new" data-close>New Arrivals</a></li>
+        <li><a href="#shop" data-tag="best-seller" data-close>Best Sellers</a></li>
+        <li><a href="#about" data-close>About Us</a></li>
+        <li><a href="#contact" data-close>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer__foot">
+      <a class="btn btn--teal btn--full" data-wa="general" href="#" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+      <a class="btn btn--sun btn--full" href="tel:+918125551000">+91 81255 51000</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Search overlay ===== -->
+<div class="overlay" id="searchOverlay" aria-hidden="true">
+  <div class="overlay__bg" data-close></div>
+  <div class="wrap">
+    <div class="card searchpanel shadow-block">
+      <form id="searchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <label class="sr" for="siteSearch">Search toys</label>
+        <input id="siteSearch" type="search" placeholder="Search teddy bears, RC cars, puzzles…">
+        <button class="btn btn--primary btn--sm" type="submit">Search</button>
+      </form>
+    </div>
+    <p class="hint">Press Esc to close</p>
+  </div>
+</div>
+
+<!-- ===== Quick view modal ===== -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+  <div class="overlay__bg" data-close></div>
+  <div class="modal__panel" id="modalPanel"></div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ============ BUSINESS CONFIG — single source of truth ============ */
+var BIZ = {
+  name: 'R C TOYS',
+  phoneDisplay: '+91 81255 51000',
+  whatsapp: '918125551000',
+  hours: [
+    ['Monday','9:30 AM – 8:00 PM'],['Tuesday','9:00 AM – 8:00 PM'],['Wednesday','9:00 AM – 8:00 PM'],
+    ['Thursday','9:00 AM – 8:00 PM'],['Friday','9:00 AM – 8:00 PM'],['Saturday','9:00 AM – 8:00 PM'],
+    ['Sunday','9:00 AM – 2:00 PM']
+  ],
+  showPrices: false   /* flip to true only when real prices are loaded */
+};
+
+function wa(msg){ return 'https://wa.me/' + BIZ.whatsapp + '?text=' + encodeURIComponent(msg); }
+var WA = {
+  general: wa('Hi ' + BIZ.name + ', I would like help finding a toy.'),
+  gifting: wa('Hi ' + BIZ.name + ", I'm looking for a gift. Could you recommend something? Age of the child: ___ , budget: ___")
+};
+document.querySelectorAll('[data-wa]').forEach(function(a){ a.href = WA[a.getAttribute('data-wa')] || WA.general; });
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('hoursList').innerHTML = BIZ.hours.map(function(h){
+  return '<li><span>' + h[0] + '</span><b>' + h[1] + '</b></li>';
+}).join('');
+
+/* ============ CATALOG DATA ============ */
+var CATS = [
+  ['soft-toys','Soft Toys & Teddies','Plush friends in every size','🧸','bubble'],
+  ['remote-control','Remote Control Toys','Cars, drones and stunt racers','🎮','tomato'],
+  ['cars-vehicles','Cars & Vehicles','Die-cast, trucks and trains','🚗','sky'],
+  ['dolls','Dolls & Doll Houses','Dolls, playsets and homes','🪆','bubble'],
+  ['educational','Educational Toys','Learn while you play','🔤','teal'],
+  ['building-blocks','Building Blocks','Build, stack, rebuild','🧱','sun'],
+  ['baby-toys','Baby Toys','Soft, safe and rattly','🍼','sky'],
+  ['outdoor','Outdoor & Ride-Ons','For the park and the porch','🛴','grass'],
+  ['board-games','Board Games','Family evenings, sorted','🎲','tomato'],
+  ['puzzles','Puzzles','Patience in a box','🧩','teal'],
+  ['action-figures','Action Figures','Heroes and collectibles','🦸','sun'],
+  ['musical','Musical Toys','Keyboards, drums and more','🎹','sky'],
+  ['arts-crafts','Arts & Crafts','Colour, cut and create','🎨','grass'],
+  ['gifting','Gift Hampers','Ready for birthdays','🎁','bubble']
+].map(function(c){ return {slug:c[0],name:c[1],blurb:c[2],glyph:c[3],tone:c[4]}; });
+
+var AGES = [
+  ['0-2','0–2 Years','Soft, safe, sensory','🍼','sky'],
+  ['3-5','3–5 Years','Pretend play & first puzzles','🧸','bubble'],
+  ['6-8','6–8 Years','Building & board games','🧱','sun'],
+  ['9-12','9–12 Years','RC, STEM & strategy','🎮','tomato'],
+  ['12+','12+ Years','Collectibles & hobby kits','🚀','teal']
+].map(function(a){ return {key:a[0],label:a[1],note:a[2],glyph:a[3],tone:a[4]}; });
+
+var PRODUCTS = [
+  {id:'p01',name:'Large Plush Teddy Bear',cat:'soft-toys',ages:['0-2','3-5','6-8'],type:'Plush',glyph:'🧸',tone:'bubble',tags:['best-seller','favourite'],desc:'Oversized huggable teddy — one of the most asked-for items at the store. Available in several sizes and colours.'},
+  {id:'p02',name:'Remote Control Stunt Car',cat:'remote-control',ages:['6-8','9-12'],type:'Remote Control',glyph:'🏎️',tone:'tomato',tags:['best-seller','trending'],desc:'Rechargeable RC car with 360° flips and full-function steering. Multiple models on the shelf.'},
+  {id:'p03',name:'Wooden Alphabet Puzzle Board',cat:'educational',ages:['3-5'],type:'Wooden',glyph:'🔤',tone:'teal',tags:['new'],desc:'Chunky wooden pegs, bright letters — an easy first step into reading.'},
+  {id:'p04',name:'Classic Building Block Set',cat:'building-blocks',ages:['3-5','6-8'],type:'Plastic',glyph:'🧱',tone:'sun',tags:['best-seller'],desc:'Interlocking blocks in a reusable storage tub. Sizes from starter to jumbo.'},
+  {id:'p05',name:'Baby Rattle & Teether Gift Set',cat:'baby-toys',ages:['0-2'],type:'Plastic',glyph:'🍼',tone:'sky',tags:['favourite'],desc:'Soft-grip rattles and teethers packed as a ready-to-give newborn gift set.'},
+  {id:'p06',name:'Doll House with Furniture',cat:'dolls',ages:['3-5','6-8'],type:'Plastic',glyph:'🏠',tone:'bubble',tags:['trending'],desc:'Multi-storey doll house with furniture and accessories included.'},
+  {id:'p07',name:'Kids Ride-On Scooter',cat:'outdoor',ages:['3-5','6-8'],type:'Ride-On',glyph:'🛴',tone:'grass',tags:['new'],desc:'Three-wheel scooter with adjustable handle and light-up wheels.'},
+  {id:'p08',name:'Family Board Game Collection',cat:'board-games',ages:['6-8','9-12','12+'],type:'Card & Board',glyph:'🎲',tone:'tomato',tags:['favourite'],desc:'Classic and modern board games — from quick card games to long strategy nights.'},
+  {id:'p09',name:'500-Piece Jigsaw Puzzle',cat:'puzzles',ages:['9-12','12+'],type:'Card & Board',glyph:'🧩',tone:'teal',tags:['new'],desc:'Landscape and cartoon prints, sturdy board pieces, poster included.'},
+  {id:'p10',name:'Superhero Action Figure',cat:'action-figures',ages:['6-8','9-12'],type:'Plastic',glyph:'🦸',tone:'sun',tags:['trending'],desc:'Poseable figures with accessories. New characters arrive regularly.'},
+  {id:'p11',name:'Kids Musical Keyboard',cat:'musical',ages:['3-5','6-8'],type:'Battery Operated',glyph:'🎹',tone:'sky',tags:['best-seller'],desc:'Multi-key keyboard with recording, demo tracks and a microphone.'},
+  {id:'p12',name:'Art & Craft Activity Kit',cat:'arts-crafts',ages:['6-8','9-12'],type:'Card & Board',glyph:'🎨',tone:'grass',tags:['new','favourite'],desc:'Colours, beads, glitter and craft paper in one box — great for a rainy afternoon.'},
+  {id:'p13',name:'Die-Cast Metal Car Set',cat:'cars-vehicles',ages:['3-5','6-8'],type:'Plastic',glyph:'🚗',tone:'sky',tags:['best-seller'],desc:'Pull-back and free-wheel metal cars sold singly or as a set.'},
+  {id:'p14',name:'Birthday Gift Hamper',cat:'gifting',ages:['0-2','3-5','6-8','9-12'],type:'Plush',glyph:'🎁',tone:'bubble',tags:['trending','favourite'],desc:'Tell us the age and budget — we put a hamper together and gift wrap it in store.'},
+  {id:'p15',name:'RC Drone with Camera',cat:'remote-control',ages:['12+'],type:'Remote Control',glyph:'🚁',tone:'tomato',tags:['new','trending'],desc:'Beginner-friendly quadcopter with altitude hold and one-key return.'},
+  {id:'p16',name:'STEM Robotics Starter Kit',cat:'educational',ages:['9-12','12+'],type:'Plastic',glyph:'🤖',tone:'teal',tags:['new'],desc:'Snap-together robotics with a build manual — a solid introduction to circuits.'}
+];
+
+var BENEFITS = [
+  ['🧸','Known for Soft Toys','Shoppers regularly mention our plush and teddy collection in their Google reviews.','bubble'],
+  ['🎯','Toys for Every Age','From newborn rattles to hobby kits for teenagers, sorted by age group.','tomato'],
+  ['🧠','Educational & Fun','Puzzles, STEM sets and learning toys alongside the pure-fun shelves.','teal'],
+  ['🎁','Gift-Friendly Picks','Tell us the age and the occasion — we will help you choose something right.','sun'],
+  ['📍','Right in 1 Town, Tarapet','Easy to reach in central Vijayawada, open seven days a week.','sky'],
+  ['💬','Ask Before You Travel','Message us on WhatsApp and we will check availability before you visit.','grass']
+];
+
+/* No invented testimonials — themes summarised from public Google reviews. */
+var REVIEW_THEMES = [
+  ['🧸','The soft toy collection','The plush and teddy range is the single thing reviewers mention most often.'],
+  ['💸','A range of price points','Reviewers describe finding options across a wide spread of budgets.'],
+  ['🤝','Help while you shop','Several reviews single out the owner and staff for how they help customers choose.']
+];
+
+var BADGE = {'best-seller':['Best Seller','best'],'new':['New Arrival','new'],'trending':['Trending','trending'],'favourite':['Customer Favourite','favourite']};
+function catName(slug){ for(var i=0;i<CATS.length;i++) if(CATS[i].slug===slug) return CATS[i].name; return 'Toys'; }
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+/* ============ RENDER: categories, ages, benefits, reviews ============ */
+function catHTML(c){
+  return '<a class="card cat reveal" href="#shop" data-cat="' + c.slug + '">' +
+    '<div class="cat__img t-' + c.tone + '"><span aria-hidden="true">' + c.glyph + '</span></div>' +
+    '<div class="cat__body"><h3>' + esc(c.name) + '</h3><p>' + esc(c.blurb) + '</p></div>' +
+    '<span class="cat__go" aria-hidden="true">→</span></a>';
+}
+document.getElementById('catRail').innerHTML = CATS.map(catHTML).join('');
+document.getElementById('catGrid').innerHTML = CATS.map(catHTML).join('');
+
+document.getElementById('ageGrid').innerHTML = AGES.map(function(a,i){
+  return '<a class="card age reveal t-' + a.tone + '" href="#shop" data-age="' + a.key + '" style="transition-delay:' + (i*45) + 'ms">' +
+    '<em aria-hidden="true">' + a.glyph + '</em><b>' + a.label + '</b><small>' + esc(a.note) + '</small></a>';
+}).join('');
+
+document.getElementById('benGrid').innerHTML = BENEFITS.map(function(b,i){
+  return '<article class="card ben reveal" style="transition-delay:' + (i*55) + 'ms">' +
+    '<em class="t-' + b[3] + '" aria-hidden="true">' + b[0] + '</em><h3>' + esc(b[1]) + '</h3><p>' + esc(b[2]) + '</p></article>';
+}).join('');
+
+document.getElementById('revGrid').innerHTML = REVIEW_THEMES.map(function(r,i){
+  return '<article class="card rev reveal" style="transition-delay:' + (i*60) + 'ms">' +
+    '<em aria-hidden="true">' + r[0] + '</em><h3>' + esc(r[1]) + '</h3><p>' + esc(r[2]) + '</p>' +
+    '<small>Summarised from public Google reviews</small></article>';
+}).join('');
+
+var sel = document.getElementById('i-interest');
+CATS.forEach(function(c){ var o=document.createElement('option'); o.value=c.name; o.textContent=c.name; sel.appendChild(o); });
+var other=document.createElement('option'); other.value='Something else'; other.textContent='Something else'; sel.appendChild(other);
+
+/* ============ MARQUEE ============ */
+var WORDS = ['Soft Toys','🧸','Remote Control','🏎️','Board Games','🎲','Puzzles','🧩','Building Blocks','🧱','Baby Toys','🍼','Gift Hampers','🎁','Art & Craft','🎨'];
+var strip = '<ul>' + WORDS.map(function(w){ return '<li>' + w + '<i>✳</i></li>'; }).join('') + '</ul>';
+document.getElementById('marqueeTrack').innerHTML = strip + strip;
+
+/* ============ PRODUCT GRID + FILTERING ============ */
+var state = { q:'', cat:'', age:'', tag:'', sort:'popular' };
+var WEIGHT = {'best-seller':4,'trending':3,'favourite':2,'new':1};
+
+function score(p){ return p.tags.reduce(function(s,t){ return s + (WEIGHT[t]||0); },0); }
+
+function filtered(){
+  var q = state.q.trim().toLowerCase();
+  var list = PRODUCTS.filter(function(p){
+    if(q && (p.name + ' ' + p.type + ' ' + p.desc + ' ' + p.cat).toLowerCase().indexOf(q) === -1) return false;
+    if(state.cat && p.cat !== state.cat) return false;
+    if(state.age && p.ages.indexOf(state.age) === -1) return false;
+    if(state.tag && p.tags.indexOf(state.tag) === -1) return false;
+    return true;
+  });
+  return list.sort(function(a,b){
+    if(state.sort === 'newest') return (b.tags.indexOf('new')>-1) - (a.tags.indexOf('new')>-1);
+    if(state.sort === 'price-asc' || state.sort === 'price-desc') return 0; /* no prices loaded yet */
+    return score(b) - score(a);
+  });
+}
+
+function ageLabel(p){
+  if(p.ages.length === 1) return p.ages[0] + ' yrs';
+  return p.ages[0].split('-')[0] + '–' + p.ages[p.ages.length-1].replace('+','') + '+ yrs';
+}
+
+function prodHTML(p,i){
+  var b = p.tags[0] ? BADGE[p.tags[0]] : null;
+  return '<article class="card prod reveal" style="transition-delay:' + (Math.min(i,8)*45) + 'ms">' +
+    '<div class="prod__media t-' + p.tone + '">' +
+      '<span class="dots" aria-hidden="true"></span>' +
+      '<span class="g" role="img" aria-label="' + esc(p.name) + '">' + p.glyph + '</span>' +
+      '<span class="prod__pending">Photo pending</span>' +
+      (b ? '<span class="badge badge--' + b[1] + '">' + b[0] + '</span>' : '') +
+      '<button class="quick" data-quick="' + p.id + '">Quick View</button>' +
+    '</div>' +
+    '<div class="prod__body">' +
+      '<p class="prod__cat">' + esc(catName(p.cat)) + '</p>' +
+      '<h3>' + esc(p.name) + '</h3>' +
+      '<div class="pills"><span class="pill">' + ageLabel(p) + '</span><span class="pill">' + esc(p.type) + '</span></div>' +
+      '<div class="prod__foot">' +
+        '<span class="price">Contact for Price</span>' +
+        '<p class="avail">Message us to confirm availability</p>' +
+        '<div class="prod__btns">' +
+          '<a class="btn btn--teal btn--sm" href="' + wa('Hi ' + BIZ.name + ", I'm interested in " + p.name + '. Could you please share the price and availability?') + '" target="_blank" rel="noopener noreferrer">Enquire</a>' +
+          '<button class="btn btn--sm ico" data-quick="' + p.id + '" aria-label="Quick view of ' + esc(p.name) + '">ⓘ</button>' +
+        '</div>' +
+      '</div>' +
+    '</div></article>';
+}
+
+function chipsHTML(){
+  var out = [];
+  if(state.cat) out.push('<button class="fchip" aria-pressed="true" data-clear="cat">' + esc(catName(state.cat)) + ' ✕</button>');
+  if(state.age){
+    var a = AGES.filter(function(x){return x.key===state.age;})[0];
+    out.push('<button class="fchip" aria-pressed="true" data-clear="age">' + (a?a.label:state.age) + ' ✕</button>');
+  }
+  if(state.q) out.push('<button class="fchip" aria-pressed="true" data-clear="q">“' + esc(state.q) + '” ✕</button>');
+  if(out.length) out.push('<button class="fchip" data-clear="all">Clear all</button>');
+  return out.join('');
+}
+
+function render(){
+  var list = filtered();
+  var grid = document.getElementById('grid');
+  document.getElementById('activeChips').innerHTML = chipsHTML();
+  document.getElementById('count').textContent = 'Showing ' + list.length + ' of ' + PRODUCTS.length + ' sample products';
+
+  if(!list.length){
+    grid.style.display = 'block';
+    grid.innerHTML = '<div class="card empty"><em>🔍</em><h3 class="headline">No toys match that search</h3>' +
+      '<p>Try a broader term, or ask us directly — the shelves hold a lot more than this sample catalogue.</p>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px">' +
+      '<button class="btn" data-clear="all">Clear filters</button>' +
+      '<a class="btn btn--teal" href="' + WA.general + '" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a></div></div>';
+  } else {
+    grid.style.display = '';
+    grid.innerHTML = list.map(prodHTML).join('');
+  }
+  observeReveals();
+}
+
+document.getElementById('q').addEventListener('input', function(e){ state.q = e.target.value; render(); });
+document.getElementById('sort').addEventListener('change', function(e){ state.sort = e.target.value; render(); });
+
+document.getElementById('tabs').addEventListener('click', function(e){
+  var t = e.target.closest('.tab'); if(!t) return;
+  state.tag = t.getAttribute('data-tag');
+  Array.prototype.forEach.call(this.querySelectorAll('.tab'), function(x){ x.setAttribute('aria-selected', String(x === t)); });
+  render();
+});
+
+document.addEventListener('click', function(e){
+  var clear = e.target.closest('[data-clear]');
+  if(clear){
+    var k = clear.getAttribute('data-clear');
+    if(k === 'all'){ state.q=''; state.cat=''; state.age=''; state.tag='';
+      document.getElementById('q').value='';
+      Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(x,i){ x.setAttribute('aria-selected', String(i===0)); });
+    }
+    else { state[k] = ''; if(k==='q') document.getElementById('q').value=''; }
+    render(); return;
+  }
+
+  var catLink = e.target.closest('[data-cat]');
+  if(catLink){ state.cat = catLink.getAttribute('data-cat'); state.age=''; render(); }
+
+  var ageLink = e.target.closest('[data-age]');
+  if(ageLink){ state.age = ageLink.getAttribute('data-age'); state.cat=''; render(); }
+
+  var tagLink = e.target.closest('a[data-tag]');
+  if(tagLink){
+    state.tag = tagLink.getAttribute('data-tag');
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(x){
+      x.setAttribute('aria-selected', String(x.getAttribute('data-tag') === state.tag));
+    });
+    render();
+  }
+});
+
+render();
+
+/* ============ QUICK VIEW MODAL ============ */
+var modal = document.getElementById('modal');
+var modalPanel = document.getElementById('modalPanel');
+var lastFocus = null;
+
+function openModal(id){
+  var p = PRODUCTS.filter(function(x){ return x.id === id; })[0];
+  if(!p) return;
+  lastFocus = document.activeElement;
+  var ageNames = p.ages.map(function(k){ var a = AGES.filter(function(x){return x.key===k;})[0]; return a?a.label:k; }).join(', ');
+  modalPanel.innerHTML =
+    '<button class="icon-btn modal__close" data-close aria-label="Close quick view">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+    '<div class="modal__grid">' +
+      '<div class="modal__media t-' + p.tone + '"><span aria-hidden="true">' + p.glyph + '</span><span class="pending">Photo pending</span></div>' +
+      '<div class="modal__body">' +
+        '<p class="eyebrow">' + esc(catName(p.cat)) + '</p>' +
+        '<h2 id="qvTitle">' + esc(p.name) + '</h2>' +
+        '<p>' + esc(p.desc) + '</p>' +
+        '<dl><div><dt>Age group</dt><dd>' + ageNames + '</dd></div>' +
+        '<div><dt>Toy type</dt><dd>' + esc(p.type) + '</dd></div>' +
+        '<div><dt>Availability</dt><dd>Confirmed on enquiry</dd></div></dl>' +
+        '<div class="modal__price"><span class="price">Contact for Price</span>' +
+        '<small>Prices and stock are confirmed by the store over WhatsApp or phone.</small></div>' +
+        '<div class="modal__cta">' +
+          '<a class="btn btn--teal" href="' + wa('Hi ' + BIZ.name + ", I'm interested in " + p.name + '. Could you please share the price and availability?') + '" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>' +
+          '<a class="btn btn--sun" href="tel:+918125551000">Call Store</a>' +
+        '</div>' +
+      '</div></div>';
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  var btn = modalPanel.querySelector('button'); if(btn) btn.focus();
+}
+
+function closeModal(){
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+  if(lastFocus) lastFocus.focus();
+}
+
+document.addEventListener('click', function(e){
+  var q = e.target.closest('[data-quick]');
+  if(q){ openModal(q.getAttribute('data-quick')); }
+});
+
+/* focus trap inside modal */
+modal.addEventListener('keydown', function(e){
+  if(e.key !== 'Tab') return;
+  var f = modalPanel.querySelectorAll('a[href],button,input,select,textarea');
+  if(!f.length) return;
+  var first = f[0], last = f[f.length-1];
+  if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+  else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+});
+
+/* ============ DRAWER + SEARCH OVERLAY ============ */
+var drawer = document.getElementById('drawer');
+var menuBtn = document.getElementById('menuBtn');
+var overlay = document.getElementById('searchOverlay');
+
+function setDrawer(open){
+  drawer.classList.toggle('open', open);
+  drawer.setAttribute('aria-hidden', String(!open));
+  menuBtn.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+  if(open) { var a = drawer.querySelector('a'); if(a) a.focus(); }
+}
+function setSearch(open){
+  overlay.classList.toggle('open', open);
+  overlay.setAttribute('aria-hidden', String(!open));
+  document.body.style.overflow = open ? 'hidden' : '';
+  if(open) document.getElementById('siteSearch').focus();
+}
+
+menuBtn.addEventListener('click', function(){ setDrawer(true); });
+document.getElementById('searchBtn').addEventListener('click', function(){ setSearch(true); });
+document.getElementById('tabSearch').addEventListener('click', function(e){ e.preventDefault(); setSearch(true); });
+
+document.addEventListener('click', function(e){
+  if(e.target.closest('[data-close]')){
+    setDrawer(false); setSearch(false); closeModal();
+  }
+});
+
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){ setDrawer(false); setSearch(false); if(modal.classList.contains('open')) closeModal(); }
+});
+
+document.getElementById('searchForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var v = document.getElementById('siteSearch').value;
+  state.q = v; state.cat=''; state.age='';
+  document.getElementById('q').value = v;
+  setSearch(false);
+  render();
+  document.getElementById('shop').scrollIntoView({behavior:'smooth'});
+});
+
+/* ============ HEADER + BACK TO TOP ============ */
+var header = document.getElementById('header');
+var topBtn = document.getElementById('topBtn');
+function onScroll(){
+  header.classList.toggle('scrolled', window.scrollY > 12);
+  topBtn.classList.toggle('show', window.scrollY > 720);
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+topBtn.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+/* ============ SCROLL REVEALS ============ */
+var io = null;
+function observeReveals(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nodes = document.querySelectorAll('.reveal:not(.in)');
+  if(reduce || !('IntersectionObserver' in window)){
+    Array.prototype.forEach.call(nodes, function(n){ n.classList.add('in'); });
+    return;
+  }
+  if(!io){
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.06});
+  }
+  Array.prototype.forEach.call(nodes, function(n){ io.observe(n); });
+}
+observeReveals();
+
+/* ============ CONTACT FORM ============ */
+var form = document.getElementById('enquiry');
+var note = document.getElementById('formNote');
+
+function setInvalid(id, bad){ document.getElementById(id).classList.toggle('invalid', bad); }
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('i-name').value.trim();
+  var phone = document.getElementById('i-phone').value.trim();
+  var email = document.getElementById('i-email').value.trim();
+  var interest = document.getElementById('i-interest').value;
+  var message = document.getElementById('i-message').value.trim();
+
+  var bad = false;
+  var e1 = name.length < 2;            setInvalid('f-name', e1);    bad = bad || e1;
+  var e2 = !/^[0-9+\s-]{10,15}$/.test(phone); setInvalid('f-phone', e2); bad = bad || e2;
+  var e3 = email !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email); setInvalid('f-email', e3); bad = bad || e3;
+  var e4 = message.length < 5;         setInvalid('f-message', e4); bad = bad || e4;
+
+  note.className = 'formnote';
+  if(bad) return;
+
+  var lines = ['Hi ' + BIZ.name + ", I'd like to make an enquiry.", 'Name: ' + name, 'Phone: ' + phone];
+  if(email) lines.push('Email: ' + email);
+  if(interest) lines.push('Interested in: ' + interest);
+  lines.push('Message: ' + message);
+
+  window.open(wa(lines.join('\n')), '_blank', 'noopener,noreferrer');
+  note.className = 'formnote ok';
+  note.textContent = 'WhatsApp should have opened in a new tab with your enquiry ready to send. If it did not, tap the green button at the bottom of the screen.';
+  form.reset();
+});
+})();
+</script>
+</body>
+</html>
